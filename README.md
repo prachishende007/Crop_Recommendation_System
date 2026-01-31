@@ -22,7 +22,6 @@ to build and evaluate predictive models.
   Crop_recommendation.ipynb # Main Jupyter Notebook
   Crop_Recommendation.csv # Dataset (required)
   README.md # Project documentation
----
   
 ---
 
@@ -121,5 +120,7 @@ XGBoost generally provides higher accuracy than Decision Tree.
 
 ### 👨‍💻 Author
 Developed by: Prachi Shende
+
 Project: Crop Recommendation System
+
 Field: Machine Learning / Data Science
