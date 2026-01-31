@@ -20,7 +20,9 @@ to build and evaluate predictive models.
 ## 📂 Project Structure
 
   Crop_recommendation.ipynb # Main Jupyter Notebook
+  
   Crop_Recommendation.csv # Dataset (required)
+  
   README.md # Project documentation
   
 ---
